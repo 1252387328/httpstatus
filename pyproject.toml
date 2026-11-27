@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "httpstatus"
+version = "0.1.0"
+description = "Offline HTTP status code and common header reference CLI (RFC 9110 + extensions). Zero dependencies."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+keywords = ["http", "status", "rfc9110", "headers", "cli"]
+
+[project.scripts]
+httpstatus = "httpstatus.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["httpstatus*"]
